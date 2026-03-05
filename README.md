@@ -1,60 +1,60 @@
 # Bear Feature Image Generator
 
-在浏览器里生成适合 [Bear Blog](https://bearblog.dev/) 风格的 Feature Image（文章封面图），纯静态、零依赖，可部署到 GitHub Pages 或 Cloudflare Pages。
+Generate [Bear Blog](https://bearblog.dev/)-style feature images (post cover images) in the browser. Static, zero dependencies, deployable to GitHub Pages or Cloudflare Pages.
 
-## 功能
+## Features
 
-- **实时预览**：输入标题、作者等，右侧即时看到 1200×630 的预览图
-- **多套模板**：Classic、Dark、Warm、Accent、ʕ•ᴥ•ʔ Bear 五种风格
-- **可选元素**：副标题、日期、Logo/图片 URL
-- **自定义 CSS**：针对 `.bg`、`.title`、`.author`、`.subtitle`、`.date`、`.bear-face`、`.logo` 等类名写样式，覆盖模板默认
-- **一键下载**：导出 PNG，适合用作 Bear 文章封面或社交分享图（Open Graph 尺寸）
+- **Live preview**: Enter title, author, and more; see a 1200×630 preview on the right
+- **Themes**: Classic, Dark, Warm, Accent, ʕ•ᴥ•ʔ Bear, Claritas, Claritas Dark
+- **Optional elements**: Subtitle, date, logo/image URL
+- **Custom CSS**: Target `.bg`, `.title`, `.author`, `.subtitle`, `.date`, `.bear-face`, `.logo` to override theme defaults
+- **One-click download**: Export PNG (Open Graph size) for Bear post covers or social sharing
 
-## 技术
+## Tech
 
-- 纯 **HTML + CSS + Vanilla JS**，无构建、无框架
-- 预览为 **SVG**（样式由内联 CSS 控制），导出时转 **PNG**
+- **HTML + CSS + Vanilla JS** only; no build step, no framework
+- Preview is **SVG** (styles via inline CSS); export outputs **PNG**
 
-## 文件结构
+## Project structure
 
 ```
 Bear-blog-Feature-image/
-  index.html   # 主页面
-  style.css    # 工具页面样式
-  app.js       # 预览、导出、主题逻辑
+  index.html   # Main page
+  style.css    # Tool UI styles
+  app.js       # Preview, export, theme logic
 ```
 
-## 使用
+## Usage
 
-### 本地
+### Local
 
-用任意静态服务器打开项目根目录，例如：
+Serve the project root with any static server, e.g.:
 
 ```bash
 # Python 3
 python3 -m http.server 8080
 
-# 或 npx
+# or npx
 npx serve .
 ```
 
-浏览器访问 `http://localhost:8080`，在左侧填写内容、选模板、可写自定义 CSS，点击「下载图片」即可。
+Open `http://localhost:8080`, fill in the form, pick a theme, optionally add custom CSS, then click **Download image**.
 
-### 部署
+### Deploy
 
 **GitHub Pages**
 
-1. 将仓库推送到 GitHub
-2. 仓库 **Settings → Pages**
-3. Source 选 **Deploy from a branch**，Branch 选 `main`，目录选 **/ (root)**，保存
+1. Push the repo to GitHub.
+2. Go to **Settings → Pages**.
+3. Set **Source** to **Deploy from a branch**, **Branch** to `main`, folder to **/ (root)**, and save.
 
 **Cloudflare Pages**
 
-1. 在 Cloudflare Pages 中连接该 GitHub 仓库
-2. Build command 留空，Output directory 填 `/`
-3. 部署后通过生成的 URL 访问
+1. Connect this GitHub repo in Cloudflare Pages.
+2. Leave **Build command** empty; set **Output directory** to `/`.
+3. Use the generated URL after deploy.
 
-## 自定义 CSS 示例
+## Custom CSS example
 
 ```css
 .title { font-size: 64px; fill: #111; }

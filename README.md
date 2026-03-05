@@ -2,6 +2,8 @@
 
 Generate [Bear Blog](https://bearblog.dev/)-style feature images (post cover images) in the browser. Static, zero dependencies, deployable to GitHub Pages or Cloudflare Pages.
 
+![Bear Feature Image Generator](https://i.see.you/2026/03/05/Ix4r/20260305223300725.jpg)
+
 ## Features
 
 - **Live preview**: Enter title, author, and more; see a 1200×630 preview on the right

@@ -7,7 +7,7 @@ Generate [Bear Blog](https://bearblog.dev/)-style feature images (post cover ima
 ## Features
 
 - **Live preview**: Enter title, author, and more; see a 1200×630 preview on the right
-- **Themes**: Classic, Dark, Warm, Accent, ʕ•ᴥ•ʔ Bear, Claritas, Claritas Dark
+- **Themes**: Classic, Dark, Warm, Accent, ʕ•ᴥ•ʔ Bear, Claritas, Claritas Dark, Another Dayu
 - **Optional elements**: Subtitle, date, logo/image URL
 - **Custom CSS**: Target `.bg`, `.title`, `.author`, `.subtitle`, `.date`, `.bear-face`, `.logo` to override theme defaults
 - **One-click download**: Export PNG (Open Graph size) for Bear post covers or social sharing
@@ -27,6 +27,12 @@ Bear-blog-Feature-image/
 ```
 
 ## Usage
+
+### Another Dayu covers
+
+Select **Another Dayu** and enter the post title. The theme centers the title inside a closed frame. With an optional cover image, it places the title beside the image.
+
+Choose a local image or paste a direct HTTPS image URL. Local files are processed in your browser. If the image host blocks cross-origin access, save the image locally and choose the file.
 
 ### Local
 
